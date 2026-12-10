@@ -1,5 +1,7 @@
 export { BlockRenderer } from "./renderer.js";
 export type { BlockRendererProps } from "./renderer.js";
+export { DocumentDesignerPanel } from "./blocks/document-designer.js";
+export type { DocumentDesignerPanelProps } from "./blocks/document-designer.js";
 export { renderElement } from "./render-element.js";
 export { cn, formatRelativeTime } from "./utils.js";
 
